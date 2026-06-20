@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<style>
+  #box { width: 150px; height: 150px; background: teal; margin-top: 10px; }
+</style>
+</head>
+<body>
+  <button id="hide">Hide</button>
+  <button id="show">Show</button>
+  <button id="toggle">Toggle</button>
+  <button id="slideUp">Slide Up</button>
+  <button id="slideDown">Slide Down</button>
+  <button id="css">Change CSS</button>
+
+  <div id="box"></div>
+
+<script>
+  $("#hide").click(function(){ $("#box").hide(); });
+  $("#show").click(function(){ $("#box").show(); });
+  $("#toggle").click(function(){ $("#box").toggle(); });
+  $("#slideUp").click(function(){ $("#box").slideUp(); });
+  $("#slideDown").click(function(){ $("#box").slideDown(); });
+  $("#css").click(function(){ $("#box").css("background-color", "orange"); });
+</script>
+</body>
+</html>

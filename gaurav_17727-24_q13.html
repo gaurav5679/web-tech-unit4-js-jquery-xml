@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Cookie Demo</title></head>
+<body>
+  <button onclick="setCookie()">Set Cookie</button>
+  <button onclick="getCookie()">Read Cookie</button>
+  <button onclick="deleteCookie()">Delete Cookie</button>
+  <p id="output"></p>
+
+<script>
+  function setCookie() {
+    document.cookie = "username=Gaurav; max-age=3600; path=/";
+    document.getElementById("output").textContent = "Cookie set!";
+  }
+
+  function getCookie() {
+    document.getElementById("output").textContent = "Cookies: " + document.cookie;
+  }
+
+  function deleteCookie() {
+    document.cookie = "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    document.getElementById("output").textContent = "Cookie deleted!";
+  }
+</script>
+</body>
+</html>

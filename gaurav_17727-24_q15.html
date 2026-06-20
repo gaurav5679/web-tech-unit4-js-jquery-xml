@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <button onclick="document.body.style.backgroundColor='lightblue'">Change Background</button>
+  <button onclick="document.getElementById('para').style.backgroundColor='yellow'">Change Paragraph Background</button>
+  <button onclick="document.getElementById('para').style.display='none'">Hide Paragraph</button>
+  <button onclick="document.getElementById('para').style.display='block'">Show Paragraph</button>
+  <button onclick="changeFont(2)">Increase Font Size</button>
+  <button onclick="changeFont(-2)">Decrease Font Size</button>
+  <button onclick="resetFont()">Reset Font</button>
+  <button onclick="document.getElementById('para').style.color='red'">Change Text Color</button>
+
+  <p id="para" style="font-size:12pt;">This is a sample paragraph for testing button events.</p>
+
+<script>
+  let fontSize = 12;
+
+  function changeFont(amount) {
+    fontSize += amount;
+    document.getElementById("para").style.fontSize = fontSize + "pt";
+  }
+
+  function resetFont() {
+    fontSize = 12;
+    document.getElementById("para").style.fontSize = "12pt";
+  }
+</script>
+</body>
+</html>

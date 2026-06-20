@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .counter-box { text-align: center; font-family: Arial; }
+  button { padding: 10px 15px; margin: 5px; background: green; color: white; border: none; }
+  #count { padding: 10px 20px; background: pink; font-size: 20px; }
+</style>
+</head>
+<body>
+  <div class="counter-box">
+    <h2>Counter App</h2>
+    <button onclick="decrease()">-</button>
+    <span id="count">0</span>
+    <button onclick="increase()">+</button>
+    <br>
+    <button onclick="reset()">Reset</button>
+  </div>
+
+<script>
+  let count = 0;
+  let display = document.getElementById("count");
+
+  function increase() {
+    count++;
+    display.textContent = count;
+  }
+  function decrease() {
+    count--;
+    display.textContent = count;
+  }
+  function reset() {
+    count = 0;
+    display.textContent = count;
+  }
+</script>
+</body>
+</html>

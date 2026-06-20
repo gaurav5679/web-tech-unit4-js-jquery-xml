@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!DOCTYPE books SYSTEM "gaurav_17727-24_q25_books.dtd">
+<books>
+  <book>
+    <title>The Alchemist</title>
+    <author>Paulo Coelho</author>
+    <price>500</price>
+  </book>
+</books>

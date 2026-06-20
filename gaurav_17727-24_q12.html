@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    background: linear-gradient(to right, purple, magenta);
+    text-align: center;
+    font-family: Arial;
+  }
+  h1 { color: white; }
+  #clock {
+    font-size: 50px;
+    background: white;
+    color: black;
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+  <h1>DIGITAL CLOCK</h1>
+  <div id="clock">00:00:00</div>
+
+<script>
+  function updateClock() {
+    let now = new Date();
+    let h = String(now.getHours()).padStart(2, '0');
+    let m = String(now.getMinutes()).padStart(2, '0');
+    let s = String(now.getSeconds()).padStart(2, '0');
+    document.getElementById("clock").textContent = h + ":" + m + ":" + s;
+  }
+
+  setInterval(updateClock, 1000);
+  updateClock();
+</script>
+</body>
+</html>

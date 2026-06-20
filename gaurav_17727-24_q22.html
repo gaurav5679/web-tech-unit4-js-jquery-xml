@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<style>
+  #mainImage { width: 400px; height: 250px; }
+  .thumb { width: 80px; height: 60px; margin: 5px; cursor: pointer; }
+</style>
+</head>
+<body>
+  <img id="mainImage" src="https://picsum.photos/id/10/400/250">
+  <br>
+  <img class="thumb" src="https://picsum.photos/id/10/80/60">
+  <img class="thumb" src="https://picsum.photos/id/20/80/60">
+  <img class="thumb" src="https://picsum.photos/id/30/80/60">
+
+<script>
+  $(".thumb").click(function(){
+    let bigSrc = $(this).attr("src").replace("80/60", "400/250");
+    $("#mainImage").attr("src", bigSrc);
+  });
+</script>
+</body>
+</html>

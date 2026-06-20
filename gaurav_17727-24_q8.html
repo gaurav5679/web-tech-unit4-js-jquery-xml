@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  table { border-collapse: collapse; }
+  td { border: 1px solid black; padding: 8px; }
+</style>
+</head>
+<body>
+  <table id="countryTable"></table>
+
+<script>
+  let countries = ["Nepal","India","China","USA","UK","Canada","Australia","Japan",
+  "Germany","France","Italy","Spain","Brazil","Russia","Mexico","Argentina",
+  "Egypt","Kenya","Nigeria","South Africa","Saudi Arabia","UAE","Qatar","Turkey",
+  "Iran","Iraq","Pakistan","Bangladesh","Sri Lanka","Bhutan","Thailand","Vietnam",
+  "Indonesia","Malaysia","Singapore","Philippines","South Korea","North Korea",
+  "Sweden","Norway","Finland","Denmark","Poland","Greece","Portugal","Netherlands",
+  "Belgium","Switzerland","Austria","New Zealand"];
+
+  let table = document.getElementById("countryTable");
+  let row;
+
+  countries.forEach(function(country, index) {
+    if (index % 6 === 0) {
+      row = table.insertRow();
+    }
+    let cell = row.insertCell();
+    cell.textContent = country;
+  });
+</script>
+</body>
+</html>

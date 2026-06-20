@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head><title>DOM Manipulation</title></head>
+<body>
+  <p id="p1">First Paragraph</p>
+  <p id="p2">Second Paragraph</p>
+  <p id="p3">Third Paragraph</p>
+  <p id="p4">Fourth Paragraph</p>
+
+<script>
+  // a. Get first paragraph by tag name
+  let firstP = document.querySelector("p");
+  console.log(firstP.textContent);
+
+  // b. Get each paragraph by id
+  let p1 = document.querySelector("#p1");
+  let p2 = document.querySelector("#p2");
+  let p3 = document.querySelector("#p3");
+  let p4 = document.querySelector("#p4");
+
+  // c. Get all p as NodeList
+  let allP = document.querySelectorAll("p");
+
+  // d. Loop through NodeList and print text content
+  allP.forEach(function(p) {
+    console.log(p.textContent);
+  });
+
+  // e. Set text content of fourth paragraph
+  p4.textContent = "Fourth Paragraph";
+
+  // f. Set id and class attribute for all paragraphs
+  allP.forEach(function(p, index) {
+    p.setAttribute("class", "para");
+    p.id = "para" + (index + 1);
+  });
+
+  // g. Change style using JavaScript
+  allP.forEach(function(p) {
+    p.style.fontSize = "20px";
+    p.style.fontFamily = "Arial";
+    p.style.border = "1px solid black";
+  });
+
+  // h. 1st & 3rd green, 2nd & 4th red
+  allP.forEach(function(p, index) {
+    if (index === 0 || index === 2) {
+      p.style.color = "green";
+    } else {
+      p.style.color = "red";
+    }
+  });
+
+  // i. Set text content, id, class to each paragraph
+  allP.forEach(function(p, index) {
+    p.textContent = "Paragraph " + (index + 1) + " updated";
+    p.id = "newPara" + (index + 1);
+    p.className = "updatedPara";
+  });
+</script>
+</body>
+</html>
